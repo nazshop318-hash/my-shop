@@ -575,11 +575,14 @@
 <script>
 (function(){
   /* ================= TELEGRAM BOT CONFIG ================= */
-  // زانیاری بۆتی تلیگرامەکەت لەم دوو دێڕە خوارەوە دابنێ:
   const TELEGRAM_BOT_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN"; 
   const TELEGRAM_CHAT_ID = "YOUR_TELEGRAM_CHAT_ID";
 
-  /* ================= INDEXEDDB STORAGE ================= */
+  /* ================= SUPABASE CONFIG ================= */
+  const SUPABASE_URL = 'https://ationsevgxyurxlrheko.supabase.co';
+  const SUPABASE_ANON_KEY = 'Sb_publishable_KKg-tACETPHPSX5ap7n7-A_Ru_YfvWD';
+
+  /* (IndexedDB fallback / Local DB storage integration) */
   const DB_NAME = 'kala_bazar_db';
   const DB_VERSION = 1;
   const STORE_NAME = 'products';
